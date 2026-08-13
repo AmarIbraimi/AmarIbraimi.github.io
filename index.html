@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amar Ibraimi – Platform Development Apprentice at Swisscom. Docker, cloud, virtualization and network infrastructure.">
+  <meta name="author" content="Amar Ibraimi">
+  <meta name="theme-color" content="#0a0e27">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amar Ibraimi · Platform Development">
+  <meta property="og:description" content="Building the infrastructure your software runs on. Platform development apprentice at Swisscom.">
+  <meta property="og:image" content="assets/amar.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Amar Ibraimi · Platform Development</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e27'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='32' font-weight='700' fill='%230072CE' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css?v=14">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">amar<span class="logo-dot">.</span>ibraimi</a>
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="de" type="button">DE</button>
+          <button class="lang-btn" data-lang="al" type="button">AL</button>
+        </div>
+      </nav>
+      <button class="hamburger" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Platform Developer</p>
+          <h1 class="hero-title gradient-text">Amar Ibraimi</h1>
+          <h2 class="hero-role" data-i18n="hero.tagline">Building the infrastructure your software runs on.</h2>
+          <p class="hero-sub" data-i18n="hero.sub">Docker, cloud and virtualization — built, automated and documented at Swisscom.</p>
+          <div class="hero-badges">
+            <span class="badge badge-open" data-i18n="hero.open">Looking for a project</span>
+            <span class="badge badge-accent" data-i18n="hero.badge">3rd Apprenticeship Year</span>
+            <span class="badge" data-i18n="hero.location">St. Gallen / Zurich, Switzerland</span>
+          </div>
+          <div class="hero-cta">
+            <a href="#experience" class="btn btn-primary" data-i18n="hero.ctaProjects">View Experience</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-code">
+          <div class="code-window glass">
+            <div class="code-titlebar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-filename">amar.js</span>
+            </div>
+            <pre class="code-body"><code id="code-output"></code><span class="code-cursor" id="code-cursor">&#9612;</span></pre>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal" data-i18n="about.eyebrow">01 · About</p>
+        <h2 class="section-title gradient-text reveal" data-i18n="about.title">Who I am</h2>
+        <div class="about-grid">
+          <div class="about-side reveal">
+            <div class="side-block">
+              <p class="side-heading" data-i18n="about.languagesHeading">Languages</p>
+              <ul class="lang-list">
+                <li class="lang-row">
+                  <span class="lang-code">DE</span>
+                  <span class="lang-name" data-i18n="lang.de">German</span>
+                  <span class="lang-pct">100%</span>
+                  <span class="meter"><span class="meter-fill" data-level="100"></span></span>
+                </li>
+                <li class="lang-row">
+                  <span class="lang-code">EN</span>
+                  <span class="lang-name" data-i18n="lang.en">English</span>
+                  <span class="lang-pct">80%</span>
+                  <span class="meter"><span class="meter-fill" data-level="80"></span></span>
+                </li>
+                <li class="lang-row">
+                  <span class="lang-code">SQ</span>
+                  <span class="lang-name" data-i18n="lang.al">Albanian</span>
+                  <span class="lang-pct">100%</span>
+                  <span class="meter"><span class="meter-fill" data-level="100"></span></span>
+                </li>
+              </ul>
+            </div>
+            <div class="side-block">
+              <p class="side-heading" data-i18n="about.hobbiesHeading">Interests &amp; hobbies</p>
+              <div class="hobby-grid">
+                <div class="hobby-tile">
+                  <span class="hobby-icon" aria-hidden="true">&#127947;</span>
+                  <span class="hobby-label" data-i18n="hobby1">Fitness</span>
+                </div>
+                <div class="hobby-tile">
+                  <span class="hobby-icon" aria-hidden="true">&#129354;</span>
+                  <span class="hobby-label" data-i18n="hobby2">Martial arts</span>
+                </div>
+                <div class="hobby-tile">
+                  <span class="hobby-icon" aria-hidden="true">&#128663;</span>
+                  <span class="hobby-label" data-i18n="hobby3">Cars</span>
+                </div>
+                <div class="hobby-tile">
+                  <span class="hobby-icon" aria-hidden="true">&#128106;</span>
+                  <span class="hobby-label" data-i18n="hobby4">Family</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="portrait reveal" id="portrait">
+            <div class="portrait-frame">
+              <img class="portrait-img" id="portrait-img" src="assets/amar.png" alt="Amar Ibraimi">
+              <span class="portrait-initials" aria-hidden="true">AI</span>
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="portrait-name">Amar Ibraimi</span>
+              <span class="portrait-role" data-i18n="about.portraitRole">Platform Development Apprentice</span>
+            </figcaption>
+          </figure>
+
+          <div class="about-text reveal">
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true">&#128188;</span>
+              <h3 class="info-title" data-i18n="about.roleTitle">Platform development apprentice</h3>
+              <p data-i18n="about.lead">Third-year apprentice at Swisscom, continuously growing and working on clean, modern and practical infrastructure.</p>
+            </div>
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true">&#9881;</span>
+              <h3 class="info-title" data-i18n="about.workTitle">What I do</h3>
+              <p data-i18n="about.body1">I build, automate and document IT infrastructure: migrating platforms into Docker, deploying cloud environments on Azure and AWS, managing virtualization with ESXi and vCenter, and wiring up the networks that connect it all.</p>
+            </div>
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true">&#10094;&#47;&#10095;</span>
+              <h3 class="info-title" data-i18n="about.mindsetTitle">Mindset</h3>
+              <p data-i18n="about.body2">Focused, independent and team-driven — I enjoy taking systems apart, understanding how they work and putting them back together better, faster and fully automated.</p>
+            </div>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card glass reveal">
+            <span class="stat-num gradient-text" data-target="11">0</span>
+            <span class="stat-label" data-i18n="stats.projects">Projects</span>
+          </div>
+          <div class="stat-card glass reveal">
+            <span class="stat-num gradient-text" data-target="13">0</span>
+            <span class="stat-label" data-i18n="stats.skills">Skill Areas</span>
+          </div>
+          <div class="stat-card glass reveal">
+            <span class="stat-num gradient-text" data-target="3">0</span>
+            <span class="stat-label" data-i18n="stats.languages">Languages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal" data-i18n="exp.eyebrow">02 · Experience</p>
+        <h2 class="section-title gradient-text reveal" data-i18n="exp.title">My journey at Swisscom</h2>
+        <p class="section-subtitle reveal" data-i18n="exp.subtitle">Five stations, one apprenticeship — from Windows networking to platform infrastructure.</p>
+        <div class="exp-list">
+          <article class="exp-station reveal">
+            <div class="exp-num"><span class="exp-idx gradient-text">01</span><span class="exp-total">/ 05</span></div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-loc">Swisscom</span>
+                <span class="exp-date" data-i18n="e1.date">Aug 2024 – Feb 2025</span>
+              </div>
+              <h3 class="exp-title" data-i18n="e1.title">ICT Bootcamp – Windows Networking</h3>
+              <p class="exp-desc" data-i18n="e1.desc">Six months of hands-on infrastructure work: Active Directory, DNS and DHCP, mail services, firewall configuration and network monitoring.</p>
+              <div class="station-tags">
+                <span class="stag">Windows Server</span>
+                <span class="stag">Active Directory</span>
+                <span class="stag">DNS / DHCP</span>
+                <span class="stag">Firewall</span>
+              </div>
+            </div>
+          </article>
+          <article class="exp-station reveal">
+            <div class="exp-num"><span class="exp-idx gradient-text">02</span><span class="exp-total">/ 05</span></div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-loc">Swisscom</span>
+                <span class="exp-date" data-i18n="e2.date">Feb 2025 – Jul 2025</span>
+              </div>
+              <h3 class="exp-title" data-i18n="e2.title">CodemiX – First Development Project</h3>
+              <p class="exp-desc" data-i18n="e2.desc">Structured introduction to application development at Swisscom: building my own small applications with version control and task management.</p>
+              <div class="station-tags">
+                <span class="stag" data-i18n="e2.tag1">App Development</span>
+                <span class="stag">Git</span>
+                <span class="stag" data-i18n="e2.tag3">Task Management</span>
+              </div>
+            </div>
+          </article>
+          <article class="exp-station reveal">
+            <div class="exp-num"><span class="exp-idx gradient-text">03</span><span class="exp-total">/ 05</span></div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-loc" data-i18n="e3.loc">Junior Center</span>
+                <span class="exp-date" data-i18n="e3.date">Aug 2025 – Feb 2026</span>
+              </div>
+              <h3 class="exp-title" data-i18n="e3.title">Management Support Assistant – Recruiting</h3>
+              <p class="exp-desc" data-i18n="e3.desc">Supporting the recruiting process for apprentices: reviewing video applications, contributing to selection decisions and helping with onboarding and apprenticeship contracts.</p>
+              <div class="station-tags">
+                <span class="stag" data-i18n="e3.tag1">Recruiting</span>
+                <span class="stag" data-i18n="e3.tag2">Assessment</span>
+                <span class="stag" data-i18n="e3.tag3">Onboarding</span>
+                <span class="stag" data-i18n="e3.tag4">Communication</span>
+              </div>
+            </div>
+          </article>
+          <article class="exp-station reveal">
+            <div class="exp-num"><span class="exp-idx gradient-text">04</span><span class="exp-total">/ 05</span></div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-loc" data-i18n="e4.loc">Thurgau / St. Gallen</span>
+                <span class="exp-date" data-i18n="e4.date">Mar 2026 – Jul 2026</span>
+              </div>
+              <h3 class="exp-title" data-i18n="e4.title">cablex Fieldservices</h3>
+              <p class="exp-desc" data-i18n="e4.desc">On-site with the field service team: accompanying service technicians on customer assignments and fault clearance across the region.</p>
+              <div class="station-tags">
+                <span class="stag" data-i18n="e4.tag1">Field Service</span>
+                <span class="stag" data-i18n="e4.tag2">Network</span>
+                <span class="stag" data-i18n="e4.tag3">On-Site</span>
+              </div>
+            </div>
+          </article>
+          <article class="exp-station exp-current reveal">
+            <div class="exp-num"><span class="exp-idx gradient-text">05</span><span class="exp-total">/ 05</span></div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-loc" data-i18n="e5.loc">Zurich / St. Gallen</span>
+                <span class="exp-date" data-i18n="e5.date">Aug 2026 – Present</span>
+              </div>
+              <h3 class="exp-title" data-i18n="e5.title">Looking for the right project</h3>
+              <p class="exp-desc" data-i18n="e5.desc">Currently searching for the right project for my next station — ideally one where I can build, automate and document platform infrastructure: Docker, cloud and virtualization.</p>
+              <div class="station-tags">
+                <span class="stag">Docker</span>
+                <span class="stag">Cloud</span>
+                <span class="stag">DevOps</span>
+                <span class="stag" data-i18n="e5.tag4">Automation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="exp-projects">
+          <h3 class="subsection-title gradient-text reveal" data-i18n="exp.projTitle">Projects</h3>
+          <p class="section-subtitle reveal" data-i18n="exp.projSubtitle">Concrete work from these stations.</p>
+          <div class="projects-grid">
+            <article class="project-card glass reveal">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true">&#128051;</span>
+                <span class="project-date" data-i18n="p1.date">494 tables</span>
+              </div>
+              <h3 class="project-title" data-i18n="p1.title">Moodle Migration to Docker</h3>
+              <p class="project-desc" data-i18n="p1.desc">Migrated an existing Moodle environment including its database onto Docker: over 494 tables exported with mysqldump and verified in the new environment. Planned according to HERMES.</p>
+              <div class="project-tags">
+                <span class="tag">Docker</span>
+                <span class="tag">MariaDB</span>
+                <span class="tag">Linux</span>
+                <span class="tag">HERMES</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true">&#128451;</span>
+                <span class="project-date">AWS</span>
+              </div>
+              <h3 class="project-title" data-i18n="p2.title">Nextcloud Infrastructure on AWS</h3>
+              <p class="project-desc" data-i18n="p2.desc">Cloud-based Nextcloud setup with separate web and database servers, provisioned and configured through shell scripts.</p>
+              <div class="project-tags">
+                <span class="tag">AWS</span>
+                <span class="tag">Nextcloud</span>
+                <span class="tag">Linux</span>
+                <span class="tag">Shell</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true">&#9729;</span>
+                <span class="project-date">ÜK 109</span>
+              </div>
+              <h3 class="project-title" data-i18n="p3.title">Azure Cloud Infrastructure</h3>
+              <p class="project-desc" data-i18n="p3.desc">Configured virtual machines, virtual networks, subnets and network security groups in Microsoft Azure.</p>
+              <div class="project-tags">
+                <span class="tag">Azure</span>
+                <span class="tag">VMs</span>
+                <span class="tag">NSGs</span>
+                <span class="tag">Subnetting</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true">&#128421;</span>
+                <span class="project-date">ÜK 190</span>
+              </div>
+              <h3 class="project-title" data-i18n="p4.title">Virtualization with ESXi / vCenter</h3>
+              <p class="project-desc" data-i18n="p4.desc">Set up a VMware ESXi host managed through vCenter — snapshots, cloning and datastores, plus Active Directory and a file server.</p>
+              <div class="project-tags">
+                <span class="tag">VMware ESXi</span>
+                <span class="tag">vCenter</span>
+                <span class="tag">Active Directory</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true">&#9881;</span>
+                <span class="project-date">Swisscom</span>
+              </div>
+              <h3 class="project-title" data-i18n="p5.title">Automated Application Process</h3>
+              <p class="project-desc" data-i18n="p5.desc">Automation for apprentice applications with duplicate checking and automatic email triggering, built on the Microsoft 365 stack.</p>
+              <div class="project-tags">
+                <span class="tag">Power Automate</span>
+                <span class="tag">SharePoint</span>
+                <span class="tag">MS Forms</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true">&#128187;</span>
+                <span class="project-date">Full-Stack</span>
+              </div>
+              <h3 class="project-title" data-i18n="p6.title">CodemiX Web Application</h3>
+              <p class="project-desc" data-i18n="p6.desc">Built frontend and backend of a web application in a team, with version control and task management.</p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Java</span>
+                <span class="tag">Spring</span>
+                <span class="tag">Git</span>
+                <span class="tag">Jira</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal" data-i18n="skills.eyebrow">03 · Skills</p>
+        <h2 class="section-title gradient-text reveal" data-i18n="skills.title">What I work with</h2>
+        <p class="section-subtitle reveal" data-i18n="skills.subtitle">Technologies I use daily across cloud, systems and code.</p>
+        <div class="skills-layout">
+          <div class="skills-tech reveal">
+            <div class="skill-group">
+              <p class="group-heading" data-i18n="skills.cat1">Cloud &amp; Containers</p>
+              <div class="skill-row"><span class="skill-name">Docker</span><span class="meter"><span class="meter-fill" data-level="92"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Azure</span><span class="meter"><span class="meter-fill" data-level="85"></span></span></div>
+              <div class="skill-row"><span class="skill-name">AWS</span><span class="meter"><span class="meter-fill" data-level="68"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Kubernetes</span><span class="meter"><span class="meter-fill" data-level="60"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Terraform</span><span class="meter"><span class="meter-fill" data-level="50"></span></span></div>
+            </div>
+            <div class="skill-group">
+              <p class="group-heading" data-i18n="skills.cat2">Systems &amp; Network</p>
+              <div class="skill-row"><span class="skill-name">Windows Server</span><span class="meter"><span class="meter-fill" data-level="88"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Active Directory</span><span class="meter"><span class="meter-fill" data-level="85"></span></span></div>
+              <div class="skill-row"><span class="skill-name">DNS / DHCP / Firewall</span><span class="meter"><span class="meter-fill" data-level="85"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Linux</span><span class="meter"><span class="meter-fill" data-level="70"></span></span></div>
+              <div class="skill-row"><span class="skill-name">ESXi / vCenter</span><span class="meter"><span class="meter-fill" data-level="90"></span></span></div>
+            </div>
+            <div class="skill-group">
+              <p class="group-heading" data-i18n="skills.cat3">Development</p>
+              <div class="skill-row"><span class="skill-name">Git</span><span class="meter"><span class="meter-fill" data-level="88"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Bash</span><span class="meter"><span class="meter-fill" data-level="80"></span></span></div>
+              <div class="skill-row"><span class="skill-name">SQL / MariaDB</span><span class="meter"><span class="meter-fill" data-level="72"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Python</span><span class="meter"><span class="meter-fill" data-level="68"></span></span></div>
+              <div class="skill-row"><span class="skill-name">TypeScript / React</span><span class="meter"><span class="meter-fill" data-level="68"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Java / Spring Boot</span><span class="meter"><span class="meter-fill" data-level="68"></span></span></div>
+            </div>
+            <div class="skill-group">
+              <p class="group-heading" data-i18n="skills.cat4">DevOps &amp; Automation</p>
+              <div class="skill-row"><span class="skill-name">CI/CD</span><span class="meter"><span class="meter-fill" data-level="70"></span></span></div>
+              <div class="skill-row"><span class="skill-name">GitHub Actions</span><span class="meter"><span class="meter-fill" data-level="70"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Monitoring</span><span class="meter"><span class="meter-fill" data-level="70"></span></span></div>
+              <div class="skill-row"><span class="skill-name">Ansible</span><span class="meter"><span class="meter-fill" data-level="70"></span></span></div>
+            </div>
+          </div>
+
+          <aside class="soft-skills reveal">
+            <p class="side-heading" data-i18n="str.title">Social competencies</p>
+            <div class="soft-item">
+              <span class="soft-icon" aria-hidden="true">&#128101;</span>
+              <div class="soft-body">
+                <h3 class="soft-title" data-i18n="s5.title">Social awareness</h3>
+                <p class="soft-desc" data-i18n="s5.desc">I listen, read the room and treat everyone with respect.</p>
+              </div>
+            </div>
+            <div class="soft-item">
+              <span class="soft-icon" aria-hidden="true">&#129309;</span>
+              <div class="soft-body">
+                <h3 class="soft-title" data-i18n="s1.title">Teamwork</h3>
+                <p class="soft-desc" data-i18n="s1.desc">I enjoy working in teams and actively contribute to shared goals.</p>
+              </div>
+            </div>
+            <div class="soft-item">
+              <span class="soft-icon" aria-hidden="true">&#128172;</span>
+              <div class="soft-body">
+                <h3 class="soft-title" data-i18n="s2.title">Clear communication</h3>
+                <p class="soft-desc" data-i18n="s2.desc">I explain technical topics so that everyone understands them.</p>
+              </div>
+            </div>
+            <div class="soft-item">
+              <span class="soft-icon" aria-hidden="true">&#127919;</span>
+              <div class="soft-body">
+                <h3 class="soft-title" data-i18n="s3.title">Independent work</h3>
+                <p class="soft-desc" data-i18n="s3.desc">I take ownership of tasks and see them through to the end.</p>
+              </div>
+            </div>
+            <div class="soft-item">
+              <span class="soft-icon" aria-hidden="true">&#128161;</span>
+              <div class="soft-body">
+                <h3 class="soft-title" data-i18n="s4.title">Solution mindset</h3>
+                <p class="soft-desc" data-i18n="s4.desc">Problems are starting points — I look for the pragmatic way forward.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="next">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal" data-i18n="next.eyebrow">04 · Outlook</p>
+        <h2 class="section-title gradient-text reveal" data-i18n="next.title">Ready for the next step</h2>
+        <p class="section-subtitle reveal" data-i18n="next.intro">Third year, full momentum: I'm ready to take on more responsibility.</p>
+        <div class="next-grid">
+          <div class="next-card glass reveal">
+            <h3 class="next-card-title" data-i18n="next.bringTitle">What I bring</h3>
+            <ul class="next-list">
+              <li data-i18n="next.bring1">A clean, structured way of working</li>
+              <li data-i18n="next.bring2">Focus on the task at hand</li>
+              <li data-i18n="next.bring3">Independent, self-driven work</li>
+              <li data-i18n="next.bring4">Team spirit</li>
+              <li data-i18n="next.bring5">Technical curiosity</li>
+            </ul>
+          </div>
+          <div class="next-card glass reveal">
+            <h3 class="next-card-title" data-i18n="next.standTitle">What I stand for</h3>
+            <ul class="next-list">
+              <li data-i18n="next.stand1">Clear, honest communication</li>
+              <li data-i18n="next.stand2">Reliability — what I start, I finish</li>
+              <li data-i18n="next.stand3">Automated, clean infrastructure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal" data-i18n="contact.eyebrow">05 · Contact</p>
+        <h2 class="section-title gradient-text reveal" data-i18n="contact.title">Let's build something together</h2>
+        <p class="section-subtitle reveal" data-i18n="contact.subtitle">Open to conversations about cloud, DevOps and everything in between.</p>
+        <div class="contact-grid">
+          <a href="mailto:amar.ibraimi@swisscom.com" class="contact-card glass reveal">
+            <span class="contact-icon" aria-hidden="true">&#9993;</span>
+            <span class="contact-label" data-i18n="contact.email">Email</span>
+            <span class="contact-value">amar.ibraimi@swisscom.com</span>
+          </a>
+          <a href="https://github.com/AmarIbraimi" target="_blank" rel="noopener noreferrer" class="contact-card glass reveal">
+            <span class="contact-icon" aria-hidden="true">&#128025;</span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/AmarIbraimi</span>
+          </a>
+          <a href="https://www.linkedin.com/in/amar-ibraimi-638056356" target="_blank" rel="noopener noreferrer" class="contact-card glass reveal">
+            <span class="contact-icon contact-icon-li" aria-hidden="true">in</span>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">amar-ibraimi</span>
+          </a>
+          <a href="assets/CV-Amar-Ibraimi.pdf" download class="contact-card glass reveal">
+            <span class="contact-icon" aria-hidden="true">&#128196;</span>
+            <span class="contact-label" data-i18n="contact.cv">Download CV</span>
+            <span class="contact-value" data-i18n="contact.cvValue">PDF, 1 page</span>
+          </a>
+          <div class="contact-card glass reveal">
+            <span class="contact-icon" aria-hidden="true">&#128205;</span>
+            <span class="contact-label" data-i18n="contact.location">Location</span>
+            <span class="contact-value" data-i18n="contact.locationValue">St. Gallen, Switzerland</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><span data-i18n="footer.text">Designed &amp; built with vanilla HTML, CSS &amp; JS</span> · &copy; 2026 Amar Ibraimi</p>
+  </footer>
+
+  <div class="home-note" id="home-note" role="status" aria-live="polite">
+    <span class="home-note-flag" aria-hidden="true">📍</span>
+    <span class="home-note-body">
+      <span class="home-note-title" data-i18n="home.title">Dobridol, North Macedonia</span>
+      <span class="home-note-text" data-i18n="home.text">This is my home village — where my family comes from.</span>
+    </span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/land.js?v=14"></script>
+  <script src="js/canvas-bg.js?v=14"></script>
+  <script src="js/code-display.js?v=14"></script>
+  <script src="js/app.js?v=14"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>CV – Amar Ibraimi</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --accent: #0072ce;
+    --accent-soft: #2f7fc4;
+    --ink: #1a1f2b;
+    --dim: #5b6272;
+    --faint: #8890a0;
+    --line: #dde2ea;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace;
+  }
+  body {
+    font-family: var(--font);
+    color: var(--ink);
+    background: #fff;
+    font-size: 11.2px;
+    line-height: 1.42;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 26px 34px 30px;
+  }
+  h1 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  .role-line {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 12.5px;
+    margin-top: 3px;
+  }
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px 14px;
+    margin-top: 6px;
+    color: var(--dim);
+    font-size: 10.6px;
+  }
+  .contact-row a { color: var(--accent); text-decoration: none; }
+  .contact-row span:not(:last-child)::after {
+    content: "·";
+    margin-left: 14px;
+    color: var(--faint);
+  }
+  section { margin-top: 15px; }
+  .section-title {
+    font-family: var(--mono);
+    font-size: 9.6px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    color: var(--accent);
+    text-transform: uppercase;
+    padding-bottom: 3px;
+    border-bottom: 1.5px solid var(--line);
+    margin-bottom: 8px;
+  }
+  .profile-text { color: var(--dim); font-size: 11.2px; }
+  .job {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 14px;
+    margin-bottom: 9px;
+  }
+  .job:last-child { margin-bottom: 0; }
+  .job-date {
+    font-family: var(--mono);
+    font-size: 9.8px;
+    color: var(--faint);
+    padding-top: 1px;
+    white-space: nowrap;
+  }
+  .job-title { font-weight: 700; font-size: 12px; }
+  .job-meta { color: var(--accent-soft); font-size: 10.4px; font-style: italic; margin-top: 1px; }
+  .job ul { margin: 4px 0 0 14px; color: var(--dim); }
+  .job li { margin: 1px 0; }
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 122px 1fr;
+    row-gap: 5px;
+    column-gap: 14px;
+    font-size: 10.8px;
+  }
+  .skill-label { font-weight: 700; color: var(--ink); }
+  .skill-value { color: var(--dim); }
+  .edu-row {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 14px;
+  }
+  .edu-title { font-weight: 700; font-size: 12px; }
+  .edu-meta { color: var(--accent-soft); font-size: 10.4px; font-style: italic; margin-top: 1px; }
+  .modules {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px 24px;
+    font-size: 10.3px;
+    color: var(--dim);
+  }
+  .modules span { color: var(--faint); font-family: var(--mono); font-size: 9.4px; margin-right: 4px; }
+</style>
+</head>
+<body>
+
+  <h1>Amar Ibraimi</h1>
+  <p class="role-line">Lernender Plattformentwickler EFZ, 3. Lehrjahr · Swisscom (Schweiz) AG</p>
+  <div class="contact-row">
+    <span><a href="mailto:amar.ibraimi@swisscom.com">amar.ibraimi@swisscom.com</a></span>
+    <span>079 699 78 87</span>
+    <span>Wil SG</span>
+    <span><a href="https://www.linkedin.com/in/amar-ibraimi-638056356">LinkedIn</a></span>
+  </div>
+
+  <section>
+    <p class="section-title">Kurzprofil</p>
+    <p class="profile-text">Lernender Plattformentwickler EFZ im dritten Lehrjahr bei Swisscom. Aktuell auf der Suche nach dem passenden Projekt für meine nächste Station — idealerweise im Bereich Cloud-Infrastruktur, Automatisierung oder Virtualisierung. In meiner Freizeit interessiere ich mich für Fitness und Kampfsport.</p>
+  </section>
+
+  <section>
+    <p class="section-title">Interne Berufserfahrung</p>
+
+    <div class="job">
+      <div class="job-date">03/2026 – 07/2026</div>
+      <div>
+        <div class="job-title">Field Service Techniker (Hauptprojekt)</div>
+        <div class="job-meta">Cablex AG (Swisscom-Tochter) · Regionen Thurgau / St. Gallen · Host: Oliver Jenni</div>
+        <ul>
+          <li>Kundeneinsätze im Kupfer- und Glasfasernetz (ADSL/VDSL, FTTH/XGS-PON) mit Service-Technikern</li>
+          <li>Störungsdiagnose und -behebung bei Internet-, TV- und Telefonie-Diensten direkt beim Kunden</li>
+          <li>Sicherer Umgang mit internen Tools: CLIMA (Infrastruktur), WFM MOT (Auftragsmanagement), iSAM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-date">08/2025 – 02/2026</div>
+      <div>
+        <div class="job-title">Management Support Assistant (MSU)</div>
+        <div class="job-meta">Junior Center Next Generation, Swisscom · Host: Lindita Sasivari</div>
+        <ul>
+          <li>Selbstständige Bearbeitung administrativer und organisatorischer Aufträge für das Management</li>
+          <li>Koordination und Kommunikation mit verschiedenen internen Stellen und Teams</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-date">02/2025 – 07/2025</div>
+      <div>
+        <div class="job-title">Codemix – Applikationsentwicklungs-Projekt</div>
+        <div class="job-meta">Junior Center Next Generation, Swisscom · Host: Dimosthenis Georgokitsos</div>
+        <ul>
+          <li>Erstes eigenes Applikationsprojekt bei Swisscom: Konzeption, Entwicklung und Abschlusspräsentation</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-date">08/2024 – 02/2025</div>
+      <div>
+        <div class="job-title">ICT Bootcamp – Windows Networking Projekt</div>
+        <div class="job-meta">Junior Center Next Generation, Swisscom · Host: Andreas Raschle</div>
+        <ul>
+          <li>Aufbau und Konfiguration von Windows-Netzwerkumgebungen (Server, Netzwerkdienste, Virtualisierung)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-title">Skills</p>
+    <div class="skills-grid">
+      <div class="skill-label">Cloud &amp; Container</div>
+      <div class="skill-value">Docker &amp; Docker Compose, Docker Secrets, AWS, VMs, Azure-Grundlagen (Modul M346)</div>
+
+      <div class="skill-label">Systeme &amp; Netzwerk</div>
+      <div class="skill-value">Windows Server, Linux, Routing, Subnetting, VLANs, Cisco Packet Tracer, Kupfer-/Glasfasernetz (Praxis bei Cablex)</div>
+
+      <div class="skill-label">Security</div>
+      <div class="skill-value">Firewall-Konfiguration, DMZ, VLAN-Segmentierung, VPN-Grundlagen, tcpdump, DSG</div>
+
+      <div class="skill-label">Development &amp; DevOps</div>
+      <div class="skill-value">Git/GitHub, CI/CD-Grundlagen, Scriptsprachen (Modul M122)</div>
+
+      <div class="skill-label">Interne Tools</div>
+      <div class="skill-value">CLIMA, WFM MOT, iSAM, Microsoft 365 (Teams, Word, Excel, PowerPoint)</div>
+
+      <div class="skill-label">Sprachen</div>
+      <div class="skill-value">Deutsch und Albanisch (Muttersprache) · Englisch (fliessend) · Französisch (Grundkenntnisse)</div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-title">Ausbildung</p>
+    <div class="edu-row">
+      <div class="job-date">08/2024 – 07/2028</div>
+      <div>
+        <div class="edu-title">Lehre als Plattformentwickler EFZ</div>
+        <div class="edu-meta">Swisscom (Schweiz) AG · Berufsfachschule GBS St. Gallen</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-title">Abgeschlossene Module (Berufsfachschule)</p>
+    <div class="modules">
+      <div><span>M114</span>Codierung, Kompression, Verschlüsselung</div>
+      <div><span>M162</span>Daten analysieren und modellieren</div>
+      <div><span>M117</span>Informatik- und Netzinfrastruktur realisieren</div>
+      <div><span>M164</span>Datenbanken erstellen und Daten einfügen</div>
+      <div><span>M122</span>Abläufe mit Scriptsprachen automatisieren</div>
+      <div><span>M169</span>Services mit Containern bereitstellen</div>
+      <div><span>M123</span>Serverdienste in Betrieb nehmen</div>
+      <div><span>M231</span>Datenschutz und Datensicherheit anwenden</div>
+      <div><span>M129</span>LAN-Komponenten in Betrieb nehmen</div>
+      <div><span>M254</span>Geschäftsprozesse beschreiben</div>
+      <div><span>M141</span>Datenbanksystem in Betrieb nehmen</div>
+      <div><span>M319</span>Applikationen entwerfen und implementieren</div>
+      <div><span>M143</span>Backup- und Restore-Systeme implementieren</div>
+      <div><span>M346</span>Cloudlösungen konzipieren und realisieren</div>
+      <div><span>M158</span>Softwaremigration planen und durchführen</div>
+    </div>
+  </section>
+
+</body>
+</html>
