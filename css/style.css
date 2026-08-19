@@ -194,6 +194,8 @@ main,
 
 .hamburger {
   display: none;
+  position: relative;
+  z-index: 101;
   flex-direction: column;
   justify-content: center;
   gap: 5px;
@@ -1396,6 +1398,8 @@ main,
 
   .nav-link {
     font-size: 1.15rem;
+    padding: 0.6rem 0;
+    display: inline-block;
   }
 
   .lang-switch {
