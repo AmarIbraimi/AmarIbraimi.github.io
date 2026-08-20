@@ -468,6 +468,136 @@ main,
   animation: blink 1s steps(2) infinite;
 }
 
+.terminal-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--text-faint);
+  transition: color 0.25s ease;
+}
+
+.terminal-hint:hover {
+  color: var(--accent-soft);
+}
+
+.terminal-hint-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--accent-soft);
+  animation: blink 1.6s steps(2) infinite;
+}
+
+.terminal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(5, 8, 20, 0.75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.terminal-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.terminal-window {
+  width: min(640px, 100%);
+  max-height: min(70vh, 520px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 40px var(--accent-glow);
+  transform: translateY(10px);
+  transition: transform 0.25s ease;
+}
+
+.terminal-overlay.show .terminal-window {
+  transform: translateY(0);
+}
+
+#terminal-close {
+  cursor: pointer;
+}
+
+.terminal-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 1rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.terminal-log {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 120px;
+  margin-bottom: 0.6rem;
+}
+
+.terminal-line {
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin-bottom: 0.4rem;
+}
+
+.terminal-line-cmd { color: var(--text); }
+.terminal-line-cmd::before { content: "amar@portfolio:~$ "; color: var(--accent-soft); }
+.terminal-line-out { color: var(--text-dim); }
+.terminal-line-error { color: #ff8578; }
+.terminal-line-accent { color: var(--accent-soft); }
+
+.terminal-input-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.6rem;
+}
+
+.terminal-prompt {
+  color: var(--accent-soft);
+  flex-shrink: 0;
+}
+
+.terminal-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  padding: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .terminal-input {
+    font-size: 16px;
+  }
+}
+
 .scroll-hint {
   position: absolute;
   bottom: 2rem;
