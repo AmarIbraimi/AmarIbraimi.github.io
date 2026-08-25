@@ -64,6 +64,16 @@
   let panY = 0;
   const pointer = { x: null, y: null };
 
+  let spinVel = AMBIENT_SPEED;
+  let userSpin = false;
+  let dragMoved = false;
+  let dragLastX = 0;
+  let dragLastT = 0;
+  let touchDragCandidate = false;
+  let touchStartX = 0;
+  let touchStartY = 0;
+  const SPIN_SETTLE = 2.2;
+
   const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   const clamp01 = (v) => Math.min(1, Math.max(0, v));
 
@@ -613,7 +623,11 @@
 
     if (mode === 'ambient') {
       panY = 0;
-      rot = (rot + AMBIENT_SPEED * dt) % TWO_PI;
+      if (!userSpin) {
+        rot += spinVel * dt;
+        spinVel += (AMBIENT_SPEED - spinVel) * Math.min(1, dt * SPIN_SETTLE);
+      }
+      rot = ((rot % TWO_PI) + TWO_PI) % TWO_PI;
       drawGlobe(BASE_GLOW * target, 1, 0, undefined, dt);
       return;
     }
@@ -725,20 +739,114 @@
   window.addEventListener('mousemove', (e) => {
     pointer.x = e.clientX;
     pointer.y = e.clientY;
-    starsFollow = !overGlobe(e.clientX, e.clientY) && !overContent(document.elementFromPoint(e.clientX, e.clientY));
+    const openHere = !overContent(document.elementFromPoint(e.clientX, e.clientY));
+    starsFollow = !overGlobe(e.clientX, e.clientY) && openHere;
+    if (!userSpin) {
+      document.body.classList.toggle('globe-hover', mode === 'ambient' && overGlobe(e.clientX, e.clientY) && openHere);
+    }
   });
   window.addEventListener('mouseleave', () => {
     pointer.x = null;
     pointer.y = null;
     starsFollow = false;
+    document.body.classList.remove('globe-hover');
   });
 
   window.addEventListener('click', (e) => {
     if (!dobridolHit || mode !== 'ambient') return;
+    if (dragMoved) return;
     if (e.target.closest('a, button, select, input, textarea')) return;
     if (Math.hypot(e.clientX - dobridolHit.x, e.clientY - dobridolHit.y) > 46) return;
     window.playDobridol();
   });
+
+  if (!reduceMotion) {
+    function beginSpin(x, t) {
+      userSpin = true;
+      dragMoved = false;
+      dragLastX = x;
+      dragLastT = t;
+      document.body.classList.add('globe-drag');
+      const sel = window.getSelection && window.getSelection();
+      if (sel) sel.removeAllRanges();
+    }
+
+    function updateSpin(x, t) {
+      if (!userSpin) return;
+      const g = geom();
+      const dt = Math.max(0.001, (t - dragLastT) / 1000);
+      const dx = x - dragLastX;
+      if (Math.abs(dx) > 0.5) dragMoved = true;
+      const deltaRad = dx / g.R;
+      rot = ((rot + deltaRad) % TWO_PI + TWO_PI) % TWO_PI;
+      const instVel = deltaRad / dt;
+      spinVel = spinVel * 0.6 + instVel * 0.4;
+      dragLastX = x;
+      dragLastT = t;
+    }
+
+    function endSpin() {
+      userSpin = false;
+      document.body.classList.remove('globe-drag');
+    }
+
+    window.addEventListener('mousedown', (e) => {
+      if (mode !== 'ambient') return;
+      if (!overGlobe(e.clientX, e.clientY)) return;
+      if (overContent(document.elementFromPoint(e.clientX, e.clientY))) return;
+      e.preventDefault();
+      beginSpin(e.clientX, performance.now());
+    });
+    window.addEventListener('mousemove', (e) => {
+      if (userSpin) updateSpin(e.clientX, performance.now());
+    });
+    window.addEventListener('mouseup', () => {
+      if (userSpin) endSpin();
+    });
+
+    window.addEventListener(
+      'touchstart',
+      (e) => {
+        if (mode !== 'ambient' || e.touches.length !== 1) return;
+        const t = e.touches[0];
+        if (!overGlobe(t.clientX, t.clientY)) return;
+        if (overContent(document.elementFromPoint(t.clientX, t.clientY))) return;
+        touchDragCandidate = true;
+        touchStartX = t.clientX;
+        touchStartY = t.clientY;
+      },
+      { passive: true }
+    );
+    window.addEventListener(
+      'touchmove',
+      (e) => {
+        if (!touchDragCandidate && !userSpin) return;
+        const t = e.touches[0];
+        if (!t) return;
+        if (!userSpin) {
+          const dx = t.clientX - touchStartX;
+          const dy = t.clientY - touchStartY;
+          if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+          if (Math.abs(dx) <= Math.abs(dy)) {
+            touchDragCandidate = false;
+            return;
+          }
+          beginSpin(touchStartX, performance.now());
+        }
+        e.preventDefault();
+        updateSpin(t.clientX, performance.now());
+      },
+      { passive: false }
+    );
+    window.addEventListener('touchend', () => {
+      touchDragCandidate = false;
+      if (userSpin) endSpin();
+    });
+    window.addEventListener('touchcancel', () => {
+      touchDragCandidate = false;
+      if (userSpin) endSpin();
+    });
+  }
 
   buildLand();
   resize();

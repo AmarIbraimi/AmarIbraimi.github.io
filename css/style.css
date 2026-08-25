@@ -50,6 +50,16 @@ body {
   pointer-events: none;
 }
 
+body.globe-hover {
+  cursor: grab;
+}
+
+body.globe-drag,
+body.globe-drag * {
+  cursor: grabbing !important;
+  user-select: none !important;
+}
+
 main,
 .nav,
 .footer {
