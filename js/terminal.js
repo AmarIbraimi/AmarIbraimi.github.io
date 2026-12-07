@@ -19,7 +19,7 @@
     en: {
       help: 'Available commands: whoami, skills, experience, contact, sudo hire-me, cd dobridol, clear, exit',
       whoami: 'Amar Ibraimi — Platform Development Apprentice @ Swisscom, 3rd year. Currently in the beem App team, looking for an IPA project from Aug 2027.',
-      skills: 'Docker · Azure · AWS · Kubernetes · Terraform · Windows Server · Active Directory · Linux · ESXi/vCenter · Git · Bash · CI/CD · Ansible',
+      skills: 'Docker · Kubernetes · Helm · Azure · AWS · Windows Server · Active Directory · Linux · ESXi/vCenter · Git · Bash · Python · GitLab CI/CD · Test Automation',
       experience: 'Swisscom: ICT Bootcamp -> CodemiX -> Recruiting -> cablex Fieldservices -> beem App (now) -> [IPA project from Aug 2027?]. See the Experience section for details.',
       contact: 'email: amar.ibraimi@swisscom.com · github.com/AmarIbraimi · linkedin.com/in/amar-ibraimi-638056356',
       hireStep1: '[sudo] password for visitor: ********',
@@ -31,7 +31,7 @@
     de: {
       help: 'Verfügbare Befehle: whoami, skills, experience, contact, sudo hire-me, cd dobridol, clear, exit',
       whoami: 'Amar Ibraimi — Lernender Plattformentwicklung @ Swisscom, 3. Lehrjahr. Aktuell im beem-App-Team, suche ab Aug 2027 ein IPA-Projekt.',
-      skills: 'Docker · Azure · AWS · Kubernetes · Terraform · Windows Server · Active Directory · Linux · ESXi/vCenter · Git · Bash · CI/CD · Ansible',
+      skills: 'Docker · Kubernetes · Helm · Azure · AWS · Windows Server · Active Directory · Linux · ESXi/vCenter · Git · Bash · Python · GitLab CI/CD · Test Automation',
       experience: 'Swisscom: ICT Bootcamp -> CodemiX -> Recruiting -> cablex Fieldservices -> beem App (jetzt) -> [IPA-Projekt ab Aug 2027?]. Details im Erfahrungs-Bereich.',
       contact: 'E-Mail: amar.ibraimi@swisscom.com · github.com/AmarIbraimi · linkedin.com/in/amar-ibraimi-638056356',
       hireStep1: '[sudo] Passwort für visitor: ********',
@@ -43,7 +43,7 @@
     al: {
       help: 'Komandat në dispozicion: whoami, skills, experience, contact, sudo hire-me, cd dobridol, clear, exit',
       whoami: 'Amar Ibraimi — Praktikant në Zhvillim Platformash @ Swisscom, viti i 3-të. Aktualisht në ekipin e beem App, kërkoj projekt IPA nga gushti 2027.',
-      skills: 'Docker · Azure · AWS · Kubernetes · Terraform · Windows Server · Active Directory · Linux · ESXi/vCenter · Git · Bash · CI/CD · Ansible',
+      skills: 'Docker · Kubernetes · Helm · Azure · AWS · Windows Server · Active Directory · Linux · ESXi/vCenter · Git · Bash · Python · GitLab CI/CD · Test Automation',
       experience: 'Swisscom: ICT Bootcamp -> CodemiX -> Recruiting -> cablex Fieldservices -> beem App (tani) -> [projekt IPA nga gush 2027?]. Detaje te seksioni Përvoja.',
       contact: 'email: amar.ibraimi@swisscom.com · github.com/AmarIbraimi · linkedin.com/in/amar-ibraimi-638056356',
       hireStep1: '[sudo] fjalëkalimi për visitor: ********',
