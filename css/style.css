@@ -1006,8 +1006,14 @@ main,
   color: var(--text-faint);
 }
 
-.exp-current .exp-date {
+.exp-current .exp-date,
+.exp-next .exp-date {
   color: var(--accent-soft);
+}
+
+.exp-next .exp-body {
+  border-left: 2px dashed var(--accent-soft);
+  padding-left: 1rem;
 }
 
 .exp-current .exp-date::before {
