@@ -66,7 +66,7 @@
   .profile-text { color: var(--dim); font-size: 11.2px; }
   .job {
     display: grid;
-    grid-template-columns: 92px 1fr;
+    grid-template-columns: 104px 1fr;
     gap: 14px;
     margin-bottom: 9px;
   }
@@ -93,7 +93,7 @@
   .skill-value { color: var(--dim); }
   .edu-row {
     display: grid;
-    grid-template-columns: 92px 1fr;
+    grid-template-columns: 104px 1fr;
     gap: 14px;
   }
   .edu-title { font-weight: 700; font-size: 12px; }
@@ -121,21 +121,33 @@
 
   <section>
     <p class="section-title">Kurzprofil</p>
-    <p class="profile-text">Lernender Plattformentwickler EFZ im dritten Lehrjahr bei Swisscom. Aktuell auf der Suche nach dem passenden Projekt für meine nächste Station — idealerweise im Bereich Cloud-Infrastruktur, Automatisierung oder Virtualisierung. In meiner Freizeit interessiere ich mich für Fitness und Kampfsport.</p>
+    <p class="profile-text">Lernender Plattformentwickler EFZ im dritten Lehrjahr bei Swisscom, aktuell für ein Jahr im beem-App-Team (Testautomatisierung &amp; QA). Ab August 2027 suche ich ein Team für meine IPA — idealerweise im Bereich Plattform-Infrastruktur, Automatisierung, Container und Cloud. In meiner Freizeit interessiere ich mich für Fitness und Kampfsport.</p>
   </section>
 
   <section>
     <p class="section-title">Interne Berufserfahrung</p>
 
     <div class="job">
+      <div class="job-date">08/2026 – 07/2027</div>
+      <div>
+        <div class="job-title">beem App – Testautomatisierung &amp; QA (aktuelles Projekt)</div>
+        <div class="job-meta">Swisscom (Schweiz) AG · beem-App-Team · Zürich · Host: Meryem Wehbe</div>
+        <ul>
+          <li>Testen neuer Releases der Security-App auf iOS, macOS, Windows und Android vor dem Go-live (Smoke- und Regressionstests in Zephyr)</li>
+          <li>Erfassen und Nachverfolgen von Bugs in Jira und Versa</li>
+          <li>Automatisierung des Release-Uploads mit Kubernetes, Helm und einer GitLab-CI/CD-Pipeline</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
       <div class="job-date">03/2026 – 07/2026</div>
       <div>
-        <div class="job-title">Field Service Techniker (Hauptprojekt)</div>
+        <div class="job-title">Field Service Techniker</div>
         <div class="job-meta">Cablex AG (Swisscom-Tochter) · Regionen Thurgau / St. Gallen · Host: Oliver Jenni</div>
         <ul>
           <li>Kundeneinsätze im Kupfer- und Glasfasernetz (ADSL/VDSL, FTTH/XGS-PON) mit Service-Technikern</li>
           <li>Störungsdiagnose und -behebung bei Internet-, TV- und Telefonie-Diensten direkt beim Kunden</li>
-          <li>Sicherer Umgang mit internen Tools: CLIMA (Infrastruktur), WFM MOT (Auftragsmanagement), iSAM</li>
         </ul>
       </div>
     </div>
@@ -147,7 +159,6 @@
         <div class="job-meta">Junior Center Next Generation, Swisscom · Host: Lindita Sasivari</div>
         <ul>
           <li>Selbstständige Bearbeitung administrativer und organisatorischer Aufträge für das Management</li>
-          <li>Koordination und Kommunikation mit verschiedenen internen Stellen und Teams</li>
         </ul>
       </div>
     </div>
@@ -179,7 +190,7 @@
     <p class="section-title">Skills</p>
     <div class="skills-grid">
       <div class="skill-label">Cloud &amp; Container</div>
-      <div class="skill-value">Docker &amp; Docker Compose, Docker Secrets, AWS, VMs, Azure-Grundlagen (Modul M346)</div>
+      <div class="skill-value">Docker &amp; Docker Compose, Docker Secrets, Kubernetes &amp; Helm (Grundlagen), AWS, VMs, Azure-Grundlagen (Modul M346)</div>
 
       <div class="skill-label">Systeme &amp; Netzwerk</div>
       <div class="skill-value">Windows Server, Linux, Routing, Subnetting, VLANs, Cisco Packet Tracer, Kupfer-/Glasfasernetz (Praxis bei Cablex)</div>
@@ -188,7 +199,10 @@
       <div class="skill-value">Firewall-Konfiguration, DMZ, VLAN-Segmentierung, VPN-Grundlagen, tcpdump, DSG</div>
 
       <div class="skill-label">Development &amp; DevOps</div>
-      <div class="skill-value">Git/GitHub, CI/CD-Grundlagen, Scriptsprachen (Modul M122)</div>
+      <div class="skill-value">Git/GitHub/GitLab, GitLab CI/CD, Bash, Python, Scriptsprachen (Modul M122)</div>
+
+      <div class="skill-label">Testing &amp; QA</div>
+      <div class="skill-value">Testautomatisierung, Smoke- und Regressionstests (iOS, macOS, Windows, Android), Zephyr, Jira, Versa</div>
 
       <div class="skill-label">Interne Tools</div>
       <div class="skill-value">CLIMA, WFM MOT, iSAM, Microsoft 365 (Teams, Word, Excel, PowerPoint)</div>
